@@ -1,0 +1,22 @@
+{
+ "data/folds.csv": "9da8814f27e8",
+ "results/crack_score_all100.csv": "f4b512fe7d30",
+ "results/dsup_gray_test.csv": "ee2be8163c66",
+ "results/dsup_test.csv": "e135ed2e41d5",
+ "results/p_dsupL_1_300.csv": "239ef54c155d",
+ "results/p_dsupL_1_600.csv": "66e037748240",
+ "results/pc_feats_all.csv": "dc4f521187be",
+ "results/v25_pc_rank.csv": "204a910dffe8",
+ "results/x06_all100/out/test_pred_fall100.json": "dbe589ba06c4",
+ "submissions/base_v69_noins.json": "055d45ea7c01",
+ "submissions/solar_v106_trackdrop.json": "1d59a56837cc",
+ "submissions/solar_v10_all100.json": "b0fb0ed04f62",
+ "submissions/solar_v22_selftrain.json": "c10ad7226952",
+ "submissions/solar_v25_topk4.json": "fb7d8252b85d",
+ "submissions/solar_v47_final.json": "1e9c8cfc7a89",
+ "submissions/solar_v53_dsup.json": "c10d442b8278",
+ "submissions/solar_v69_prod600.json": "ca85b6753ab9",
+ "submissions/solar_v86_v84add152.json": "4c5510e218f9",
+ "submissions/solar_v97_v86drop.json": "830d46323c1a",
+ "submissions/solar_v98_v97ins.json": "35eb20c230ea"
+}

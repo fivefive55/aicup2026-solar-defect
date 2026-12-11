@@ -1,0 +1,8 @@
+# A（v25 → v106 核對鏈）：只要 CPU 套件。版本照本機 .venv（12/04 雜湊一致的環境）固定。
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+pandas==3.1.1
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+shapely==2.2.0

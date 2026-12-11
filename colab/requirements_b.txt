@@ -1,0 +1,8 @@
+# B（從權重重做上游）：另外要 PyTorch、YOLO、DINOv2。torch==2.15.0、torchvision==0.29.2 另外裝（PyPI 預設 CUDA 版，見 notebook）。
+-r requirements_a.txt
+ultralytics==8.4.215
+transformers==5.23.0
+huggingface_hub==2.4.0
+safetensors==0.8.0
+tokenizers==0.23.3
+tqdm==4.70.1

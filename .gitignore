@@ -1,0 +1,7 @@
+data/
+work_up/
+_yolo/
+_yolo_train/
+__pycache__/
+repro_*_log.txt
+repro_*_result.md
